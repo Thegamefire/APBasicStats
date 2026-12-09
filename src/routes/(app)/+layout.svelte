@@ -1,5 +1,5 @@
 <script lang="ts">
-    import './layout.css';
+    import '../layout.css';
     import favicon from '$lib/assets/favicon.webp';
     import Navbar from "$lib/components/Navbar.svelte";
     import Footer from "$lib/components/Footer.svelte";
